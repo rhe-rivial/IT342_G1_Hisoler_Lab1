@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BoduBodu</string>
+
+    <string name="signup_text">
+    Don’t have an account? <font color='#D2691E'><b>Sign up</b></font>
+    </string>
+
+</resources>
