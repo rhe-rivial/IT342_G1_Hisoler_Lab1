@@ -20,7 +20,7 @@ function Sidebar() {
     <div className="sidebar">
 
       <div>
-        <h2 className="logo">BodyCore</h2>
+        <h2 className="logo">BoduBodu</h2>
 
         <nav className="nav-links">
           <NavLink to="/dashboard">Dashboard</NavLink>
