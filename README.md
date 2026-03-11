@@ -69,6 +69,36 @@ http://localhost:3000
 
 **Steps to run mobile app**
 
+1. Open Android Studio
+2. Click Open Project
+3. Select the mobile folder inside the repository
+
+Android Studio will automatically sync Gradle dependencies.
+
+*Make sure the backend server is running*
+
+The mobile app connects to the backend API.
+
+*Start the backend first*
+
+1. Follow steps for backend
+
+Backend runs at:
+
+http://localhost:8080
+
+The Android emulator accesses it using:
+
+http://10.0.2.2:8080
+
+*Start an Android emulator*
+
+1. Open Device Manager in Android Studio
+2. Start a virtual device (Pixel API 34 recommended)
+3. Click the Run ▶ button in Android Studio.
+
+The app will install on the emulator and launch automatically.
+
 **List of API endpoints**
 
 *Authentication Endpoints*

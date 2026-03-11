@@ -17,7 +17,7 @@ Password encryption (BCrypt): DONE
 *Frontend (ReactJS)*
 Register            : DONE
 Login               : DONE
-Dashboard/Profile   : IN-PROGRESS
+Dashboard/Profile   : DONE
 Logout              : DONE
 
 
@@ -25,14 +25,14 @@ Logout              : DONE
 *February 14, 2026*
 
 *Mobile Application (Android Kotlin)*
-Register screen                             : IN-PROGRESS
-Login screen                                : IN-PROGRESS
-Dashboard/Profile screen (protected)        : TODO
-Logout functionality                        : TODO
-Connection to the same Spring Boot backend  : TODO
+Register screen                             : DONE
+Login screen                                : DONE
+Dashboard/Profile screen (protected)        : DONE
+Logout functionality                        : DONE
+Connection to the same Spring Boot backend  : DONE
 
 
 *Backend Finalization*
-Proper logout handling                      : TODO
-Improved validation and error handling      : TODO
-Consistent API responses                    : TODO
+Proper logout handling                      : DONE
+Improved validation and error handling      : DONE
+Consistent API responses                    : DONE
